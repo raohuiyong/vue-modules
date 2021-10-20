@@ -1,6 +1,6 @@
-基于[awesome-github-vue](https://github.com/opendigg/awesome-github-vue)进行更新迭代，如果有更好用的vue插件，欢迎大家给我留言
+由于[awesome-github-vue](https://github.com/opendigg/awesome-github-vue)似乎已经不维护了，暂时又没有找到其它替代地址，所以基于[awesome-github-vue](https://github.com/opendigg/awesome-github-vue)进行更新迭代新的项目，如果有更好用的vue插件，欢迎大家给我留言
 
-如果收录的项目有错误，可以通过[issue](https://gitee.com/raohuiyong/vue-modules/issues)反馈给我们。这里的项目Star数不是实时更新的，一般是一周更新一次。
+如果收录的项目有错误，可以通过[issue](https://gitee.com/raohuiyong/vue-modules/issues)反馈给我们。这里的项目Star数不是实时更新的。
 
 # 内容
 
