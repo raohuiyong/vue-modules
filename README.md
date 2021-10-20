@@ -10,7 +10,7 @@
 - [服务端](#服务端)
 - [辅助工具](#辅助工具)
 - [应用实例](#应用实例)
-- [Demo 示例](#demo示例)
+- [Demo 示例](#Demo)
 
 ## UI 组件
 
@@ -372,7 +372,7 @@
 - [fewords](https://github.com/sapjax/fewords) ★63 - 功能极其简单的笔记本
 - [adminify](https://github.com/wxs77577/adminify) ★46 - 一个基于 Vuetify material 的 Admin 面板
 
-## Demo 示例
+## Demo
 
 - [vue2-elm](https://github.com/bailicangdu/vue2-elm) ★8036 - 重写饿了么 webapp
 - [Vue-cnodejs](https://github.com/shinygang/Vue-cnodejs) ★2491 - 基于 vue 重写 Cnodejs.org 的 webapp
