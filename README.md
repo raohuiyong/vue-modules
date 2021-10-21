@@ -329,6 +329,7 @@
 - [vue-count-to](https://github.com/PanJiaChen/vue-countTo) ★1100 - 数字计数动画
 - [lucky-canvas](https://github.com/LuckDraw/lucky-canvas?awesome-github-vue) ★2300 - 一个基于 JavaScript 的跨平台 ( 大转盘 / 九宫格 ) 抽奖插件
 - [element-ui-el-table-draggable](https://github.com/WakuwakuP/element-ui-el-table-draggable#readme) ★80 - 一个基于 element-ui 中 el-table 组件添加拖拽功能
+- [websocket-heartbeat-js](https://github.com/zimv/websocket-heartbeat-js) ★524 - 心跳检测及自动重连机制
 
 ## 服务端
 
