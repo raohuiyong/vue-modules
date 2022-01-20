@@ -331,6 +331,8 @@
 - [element-ui-el-table-draggable](https://github.com/WakuwakuP/element-ui-el-table-draggable#readme) ★80 - 一个基于 element-ui 中 el-table 组件添加拖拽功能
 - [websocket-heartbeat-js](https://github.com/zimv/websocket-heartbeat-js) ★524 - 心跳检测及自动重连机制
 - [sign-canvas](https://github.com/langyuxiansheng/vue-sign-canvas) ★253 - 基于 canvas 开发的手写签名板(电子签名板)
+- [vue-awesome](https://github.com/Justineo/vue-awesome/blob/master/README.zh_CN.md) ★2300 - 基于 Vue.js 的强大 SVG 图标组件。已内置 Font Awesome 图标。
+- [@jiaminghi/data-view](https://github.com/DataV-Team/DataV#readme) ★6000 - 基于Vue的数据可视化组件库
 
 ## 服务端
 
