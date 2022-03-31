@@ -334,6 +334,7 @@
 - [vue-awesome](https://github.com/Justineo/vue-awesome/blob/master/README.zh_CN.md) ★2300 - 基于 Vue.js 的强大 SVG 图标组件。已内置 [Font Awesome](https://fontawesome.com/) 图标。
 - [@jiaminghi/data-view](https://github.com/DataV-Team/DataV#readme) ★6000 - 基于Vue的数据可视化组件库
 - [toast](https://ui.toast.com/) 使用组件库，包含编辑器、日历、图像编辑等
+- [vue-image-crop-upload](https://github.com/dai-siki/vue-image-crop-upload/blob/master/README-zh.md) ★1900 vue图片剪裁上传组件
 
 ## 服务端
 
