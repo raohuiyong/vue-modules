@@ -335,6 +335,7 @@
 - [@jiaminghi/data-view](https://github.com/DataV-Team/DataV#readme) ★6000 - 基于Vue的数据可视化组件库
 - [toast](https://ui.toast.com/) 使用组件库，包含编辑器、日历、图像编辑等
 - [vue-image-crop-upload](https://github.com/dai-siki/vue-image-crop-upload/blob/master/README-zh.md) ★1900 vue图片剪裁上传组件
+- [vue-splitpane](https://github.com/PanJiaChen/vue-split-pane#readme) ★459 窗口拆分
 
 ## 服务端
 
