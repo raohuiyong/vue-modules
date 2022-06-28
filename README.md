@@ -328,7 +328,8 @@
 - [vue-json-pretty](https://leezng.github.io/vue-json-pretty/) ★ - JSON 格式化
 - [vue-count-to](https://github.com/PanJiaChen/vue-countTo) ★1100 - 数字计数动画
 - [lucky-canvas](https://github.com/LuckDraw/lucky-canvas?awesome-github-vue) ★2300 - 一个基于 JavaScript 的跨平台 ( 大转盘 / 九宫格 ) 抽奖插件
-- [element-ui-el-table-draggable](https://github.com/WakuwakuP/element-ui-el-table-draggable#readme) ★80 - 一个基于 element-ui 中 el-table 组件添加拖拽功能
+- [element-ui-el-table-draggable](https://github.com/WakuwakuP/element-ui-el-table-draggable#readme) ★80 - 一个基于 element-ui 中 el-table 组件添加拖拽功
+能
 - [websocket-heartbeat-js](https://github.com/zimv/websocket-heartbeat-js) ★524 - 心跳检测及自动重连机制
 - [sign-canvas](https://github.com/langyuxiansheng/vue-sign-canvas) ★253 - 基于 canvas 开发的手写签名板(电子签名板)
 - [vue-awesome](https://github.com/Justineo/vue-awesome/blob/master/README.zh_CN.md) ★2300 - 基于 Vue.js 的强大 SVG 图标组件。已内置 [Font Awesome](https://fontawesome.com/) 图标。
@@ -336,6 +337,7 @@
 - [toast](https://ui.toast.com/) 使用组件库，包含编辑器、日历、图像编辑等
 - [vue-image-crop-upload](https://github.com/dai-siki/vue-image-crop-upload/blob/master/README-zh.md) ★1900 vue图片剪裁上传组件
 - [vue-splitpane](https://github.com/PanJiaChen/vue-split-pane#readme) ★459 窗口拆分
+- [vue-material-input](https://www.npmjs.com/package/vue-material-input) ★23 输入后标题上移
 
 ## 服务端
 
