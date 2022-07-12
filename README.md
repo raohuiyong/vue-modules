@@ -338,6 +338,8 @@
 - [vue-image-crop-upload](https://github.com/dai-siki/vue-image-crop-upload/blob/master/README-zh.md) ★1900 vue图片剪裁上传组件
 - [vue-splitpane](https://github.com/PanJiaChen/vue-split-pane#readme) ★459 窗口拆分
 - [vue-material-input](https://www.npmjs.com/package/vue-material-input) ★23 输入后标题上移
+- [ailabel](https://github.com/fuyi501/ailabel-me) ★22 一款基于vue的数据标注工具
+- [labelbee](https://github.com/open-mmlab/labelbee/blob/main/packages/lb-demo/README.md) ★88 一款基于react的数据标注工具
 
 ## 服务端
 
