@@ -340,6 +340,8 @@
 - [vue-material-input](https://www.npmjs.com/package/vue-material-input) ★23 输入后标题上移
 - [ailabel](https://github.com/fuyi501/ailabel-me) ★22 一款基于vue的数据标注工具
 - [labelbee](https://github.com/open-mmlab/labelbee/blob/main/packages/lb-demo/README.md) ★88 一款基于react的数据标注工具
+- [vue-draggable-resizable](https://github.com/mauricius/vue-draggable-resizable) ★2.6K 一款基于vue2.0的H5编辑器
+- [vue3-draggable-resizable](https://github.com/a7650/vue3-draggable-resizable/blob/main/docs/document_zh.md) ★298 一款基于vue3.0的H5编辑器
 
 ## 服务端
 
