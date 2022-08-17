@@ -229,6 +229,7 @@
 - [vue-element-starter](https://github.com/Metnew/vue-element-starter) ★83 - vue 启动页
 - [vuemin](https://github.com/yangjiewu/vuemin) ★17 - 基于 Vue 的企业级前端开发框架
 - [vue-team-template](https://github.com/woleicom/vue-team-template) ★12 - 一种构建 vue 项目的选择方案
+- [tdesign](https://github.com/woleicom/vue-team-template) ★2.2k - 支持vue/react/小程序等多终端解决方案的UI框架
 
 ## 实用库
 
@@ -330,7 +331,7 @@
 - [lucky-canvas](https://github.com/LuckDraw/lucky-canvas?awesome-github-vue) ★2300 - 一个基于 JavaScript 的跨平台 ( 大转盘 / 九宫格 ) 抽奖插件
 - [element-ui-el-table-draggable](https://github.com/WakuwakuP/element-ui-el-table-draggable#readme) ★80 - 一个基于 element-ui 中 el-table 组件添加拖拽功
 能
-- [websocket-heartbeat-js](https://github.com/zimv/websocket-heartbeat-js) ★524 - 心跳检测及自动重连机制
+- [websocket-heartbeat-js](https://github.com/zimv/websocket-heartbeat-js) ★592 - 心跳检测及自动重连机制
 - [sign-canvas](https://github.com/langyuxiansheng/vue-sign-canvas) ★253 - 基于 canvas 开发的手写签名板(电子签名板)
 - [vue-awesome](https://github.com/Justineo/vue-awesome/blob/master/README.zh_CN.md) ★2300 - 基于 Vue.js 的强大 SVG 图标组件。已内置 [Font Awesome](https://fontawesome.com/) 图标。
 - [@jiaminghi/data-view](https://github.com/DataV-Team/DataV#readme) ★6000 - 基于Vue的数据可视化组件库
@@ -338,10 +339,10 @@
 - [vue-image-crop-upload](https://github.com/dai-siki/vue-image-crop-upload/blob/master/README-zh.md) ★1900 vue图片剪裁上传组件
 - [vue-splitpane](https://github.com/PanJiaChen/vue-split-pane#readme) ★459 窗口拆分
 - [vue-material-input](https://www.npmjs.com/package/vue-material-input) ★23 输入后标题上移
-- [ailabel](https://github.com/fuyi501/ailabel-me) ★22 一款基于vue的数据标注工具
-- [labelbee](https://github.com/open-mmlab/labelbee/blob/main/packages/lb-demo/README.md) ★88 一款基于react的数据标注工具
 - [vue-draggable-resizable](https://github.com/mauricius/vue-draggable-resizable) ★2.6K 一款基于vue2.0的H5编辑器
 - [vue3-draggable-resizable](https://github.com/a7650/vue3-draggable-resizable/blob/main/docs/document_zh.md) ★298 一款基于vue3.0的H5编辑器
+- [AILabel](https://www.npmjs.com/package/ailabel) ★ 一款基于vue2.0的标注编辑器
+- [labelbee](https://github.com/open-mmlab/labelbee/blob/main/packages/lb-demo/README.md) ★95 一款基于React的标注编辑器
 
 ## 服务端
 
