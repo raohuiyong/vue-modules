@@ -343,6 +343,8 @@
 - [vue3-draggable-resizable](https://github.com/a7650/vue3-draggable-resizable/blob/main/docs/document_zh.md) ★298 一款基于vue3.0的H5编辑器
 - [AILabel](https://www.npmjs.com/package/ailabel) ★ 一款基于vue2.0的标注编辑器
 - [labelbee](https://github.com/open-mmlab/labelbee/blob/main/packages/lb-demo/README.md) ★95 一款基于React的标注编辑器
+- [vue-carousel](https://github.com/SSENSE/vue-carousel) ★1700 一款基于vue的轮播组件
+
 
 ## 服务端
 
