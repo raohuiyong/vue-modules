@@ -344,7 +344,7 @@
 - [AILabel](https://www.npmjs.com/package/ailabel) ★ 一款基于vue2.0的标注编辑器
 - [labelbee](https://github.com/open-mmlab/labelbee/blob/main/packages/lb-demo/README.md) ★95 一款基于React的标注编辑器
 - [vue-carousel](https://github.com/SSENSE/vue-carousel) ★1700 一款基于vue的轮播组件
-
+- [vue-tour](https://github.com/pulsardev/vue-tour) ★2100 一款基于vue的流程提示、引导提示
 
 ## 服务端
 
