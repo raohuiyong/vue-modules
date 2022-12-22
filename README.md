@@ -74,7 +74,7 @@
 - [vue-paginate](https://github.com/TahaSh/vue-paginate) ★261 - 分页数据的简约 VueJS 插件
 - [vue-ydui](https://github.com/ydcss/vue-ydui) ★247 - 基于 Vue2 的移动端和微信 UI
 - [vue-mugen-scroll](https://github.com/egoist/vue-mugen-scroll) ★239 - 无限滚动组件
-- [vue-virtual-scroller](https://github.com/Akryum/vue-virtual-scroller) ★238 - 带任意数目数据的顺畅的滚动
+- [vue-virtual-scroller](https://github.com/Akryum/vue-virtual-scroller) ★7.5K - 虚拟滚动
 - [vue2-calendar](https://github.com/icai/vue2-calendar) ★236 - 支持 lunar 和日期事件的日期选择器
 - [vue-dropzone](https://github.com/rowanwins/vue-dropzone) ★233 - 用于文件上传的 Vue 组件
 - [vue2-douban-market](https://github.com/Awheat/vue2-douban-market) ★233 - 仿豆瓣市集 webapp 项目
