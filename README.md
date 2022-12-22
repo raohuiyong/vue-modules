@@ -345,6 +345,7 @@
 - [labelbee](https://github.com/open-mmlab/labelbee/blob/main/packages/lb-demo/README.md) ★95 一款基于React的标注编辑器
 - [vue-carousel](https://github.com/SSENSE/vue-carousel) ★1700 一款基于vue的轮播组件
 - [vue-tour](https://github.com/pulsardev/vue-tour) ★2100 一款基于vue的流程提示、引导提示
+- [GSAP](https://github.com/greensock/GSAP) ★15.4K 一款动画组件
 
 ## 服务端
 
