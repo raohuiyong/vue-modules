@@ -346,6 +346,7 @@
 - [vue-carousel](https://github.com/SSENSE/vue-carousel) ★1700 一款基于vue的轮播组件
 - [vue-tour](https://github.com/pulsardev/vue-tour) ★2100 一款基于vue的流程提示、引导提示
 - [GSAP](https://github.com/greensock/GSAP) ★15.4K 一款动画组件
+- [vue-codemirror](https://www.npmjs.com/package/vue-codemirror) ★2.7K 一款基于vue的代码高亮组件
 
 ## 服务端
 
