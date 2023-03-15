@@ -24,7 +24,11 @@
 - [Keen-UI](https://github.com/JosephusPaye/Keen-UI) ★2749 - 轻量级的基本 UI 组件合集
 - [vonic](https://github.com/wangdahoo/vonic) ★1913 - 快速构建移动端单页应用
 - [vue-multiselect](https://github.com/monterail/vue-multiselect) ★1539 - Vue.js 选择框解决方案
-- [eme](https://github.com/egoist/eme) ★1529 - 优雅的 Markdown 编辑器
+- [eme](https://github.com/egoist/eme) ★2K - 优雅的 Markdown 编辑器
+- [markcook](https://github.com/jrainlau/markcook) ★550 - 好看的 markdown 编辑器
+- [mavonEditor](https://github.com/hinesboy/mavonEditor) ★6K - 基于 Vue 的 markdown 编辑器
+- [vue-simplemde](https://github.com/F-loat/vue-simplemde) ★761 - VueJS 的 Markdown 编辑器组件
+- [vue-mdEditor](https://github.com/ovenslove/vue-mdEditor) ★474 - 基于 VUE 的 markdown 文本编辑器
 - [vueAdmin](https://github.com/taylorchen709/vueAdmin) ★1455 - 基于 vuejs2 和 element 的简单的管理员模板
 - [bootstrap-vue](https://github.com/pi0/bootstrap-vue) ★1267 - 应用于 Vuejs2 的 Twitter 的 Bootstrap 4 组件
 - [Vue.Draggable](https://github.com/David-Desmaisons/Vue.Draggable) ★1191 - 实现拖放和视图模型数组同步
@@ -59,7 +63,6 @@
 - [vue-sortable](https://github.com/sagalbot/vue-sortable) ★373 - 轻松添加拖拽排序
 - [vue-picture-input](https://github.com/alessiomaffeis/vue-picture-input) ★352 - 移动友好的图片文件输入组件
 - [vue-echarts-v3](https://github.com/xlsdg/vue-echarts-v3) ★351 - VueJS 组件封装
-- [markcook](https://github.com/jrainlau/markcook) ★343 - 好看的 markdown 编辑器
 - [vue-video-player](https://github.com/surmon-china/vue-video-player) ★336 - VueJS 视频及直播播放器
 - [vue-google-maps](https://github.com/GuillaumeLeclerc/vue-google-maps) ★334 - 带有双向数据绑定 Google 地图组件
 - [vue-trend](https://github.com/QingWei-Li/vue-trend) ★332 - 简单优雅的星光线条
@@ -88,13 +91,11 @@
 - [mint-loadmore](https://github.com/mint-ui/mint-loadmore) ★203 - VueJS 的双向下拉刷新组件
 - [vue-slider-component](https://github.com/NightCatSama/vue-slider-component) ★202 - 在 vue1 和 vue2 中使用滑块
 - [vue-chat](https://github.com/microzz/vue-chat) ★200 - Vue 全家桶+Socket.io+Express/Koa2 打造一个智能聊天室
-- [mavonEditor](https://github.com/hinesboy/mavonEditor) ★179 - 基于 Vue 的 markdown 编辑器
 - [vue-carousel-3d](https://github.com/Wlada/vue-carousel-3d) ★173 - VueJS 的 3D 轮播组件
 - [vue-baidu-map](https://github.com/Dafrok/vue-baidu-map) ★170 - 基于 Vue 2 的百度地图组件库
 - [sweet-modal-vue](https://github.com/adeptoas/sweet-modal-vue) ★170 - 精美的点击提示对话框
 - [vue-particles](https://github.com/creotip/vue-particles) ★168 - 粒子背景的 vue 组件
 - [vue-swiper](https://github.com/weilao/vue-swiper) ★167 - 易于使用的滑块组件
-- [vue-simplemde](https://github.com/F-loat/vue-simplemde) ★166 - VueJS 的 Markdown 编辑器组件
 - [vue-slide](https://github.com/hilongjw/vue-slide) ★161 - vue 轻量级滑动组件
 - [vue-dragula](https://github.com/Astray-git/vue-dragula) ★157 - 使拖放变得简单
 - [vue-drag-and-drop-list](https://github.com/Alex-fun/vue-drag-and-drop-list) ★156 - 创建排序列表的 Vue 指令
@@ -110,7 +111,6 @@
 - [vue-social-sharing](https://github.com/nicolasbeauvais/vue-social-sharing) ★142 - 社交分享组件
 - [vue-images](https://github.com/littlewin-wang/vue-images) ★139 - 显示一组图片的 lightbox 组件
 - [vue-impression](https://github.com/NewDadaFE/vue-impression) ★134 - 移动 Vuejs2 UI 元素
-- [vue-mdEditor](https://github.com/ovenslove/vue-mdEditor) ★131 - 基于 VUE 的 markdown 文本编辑器
 - [vue-typer](https://github.com/cngu/vue-typer) ★130 - 模拟用户输入选择和删除文本的 Vue 组件
 - [vue-highcharts](https://github.com/weizhenye/vue-highcharts) ★130 - HighCharts 组件
 - [vue-tooltip](https://github.com/Akryum/vue-tooltip) ★129 - 带绑定信息提示的提示工具
