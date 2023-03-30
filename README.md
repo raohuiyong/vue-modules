@@ -204,6 +204,7 @@
 - [vue-cascading-address](https://github.com/savokiss/vue-cascading-address) ★9 - vue 地区选择器
 - [dd-vue-component](https://github.com/ibufu/dd-vue-component) ★7 - 订单来了的公共组件库
 - [vue-button](https://github.com/steven5538/vue-button) ★5 - Vue 按钮组件
+- [vue-infinite-scroll](https://github.com/ElemeFE/vue-infinite-scroll#readme) ★2.8K - Vue 无限滚动
 
 ## 开发框架
 
