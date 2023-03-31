@@ -353,6 +353,7 @@
 - [style-vw-loader](https://github.com/hyy1115/style-vw-loader) ★62 - 行内样式px自动转vw
 - [vue-codemirror](https://www.npmjs.com/package/vue-codemirror) ★2.7K 一款基于vue的代码高亮组件
 - [@wangeditor/editor](https://github.com/wangeditor-team/wangEditor) ★15.3K 富文本编辑器
+- [v-scale-screen](https://github.com/Alfred-Skyblue/v-scale-screen/blob/HEAD/README.zh_CN.md) ★423 大屏自适应容器组件
 
 ## 服务端
 
