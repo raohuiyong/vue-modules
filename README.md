@@ -165,6 +165,7 @@
 - [vue-popup-mixin](https://github.com/myronliu347/vue-popup-mixin) ★47 - 用于管理弹出框的遮盖层
 - [vue-ripple-directive](https://github.com/PygmySlowLoris/vue-ripple-directive) ★45 - 使用 Vue 指令的 Material 波纹效果
 - [vue-cropper](https://github.com/xyxiao001/vue-cropper) ★42 - 一个简单的 vue 的图片裁剪插件
+- [cropperjs](https://github.com/xyxiao001/vue-cropper) ★11.4K - 图片裁剪插件
 - [vue-ztree](https://github.com/lisiyizu/vue-ztree) ★41 - 用 vue 写的树层级组件
 - [vue-touch-keyboard](https://github.com/icebob/vue-touch-keyboard) ★41 - VueJS 虚拟键盘组件
 - [cubeex](https://github.com/fangyongbao/cubeex) ★40 - 包含一套完整的移动 UI
@@ -204,7 +205,6 @@
 - [vue-cascading-address](https://github.com/savokiss/vue-cascading-address) ★9 - vue 地区选择器
 - [dd-vue-component](https://github.com/ibufu/dd-vue-component) ★7 - 订单来了的公共组件库
 - [vue-button](https://github.com/steven5538/vue-button) ★5 - Vue 按钮组件
-- [vue-infinite-scroll](https://github.com/ElemeFE/vue-infinite-scroll#readme) ★2.8K - Vue 无限滚动
 
 ## 开发框架
 
@@ -230,7 +230,6 @@
 - [vue-element-starter](https://github.com/Metnew/vue-element-starter) ★83 - vue 启动页
 - [vuemin](https://github.com/yangjiewu/vuemin) ★17 - 基于 Vue 的企业级前端开发框架
 - [vue-team-template](https://github.com/woleicom/vue-team-template) ★12 - 一种构建 vue 项目的选择方案
-- [tdesign](https://github.com/woleicom/vue-team-template) ★2.2k - 支持vue/react/小程序等多终端解决方案的UI框架
 
 ## 实用库
 
@@ -347,6 +346,11 @@
 - [vue-carousel](https://github.com/SSENSE/vue-carousel) ★1700 一款基于vue的轮播组件
 - [vue-tour](https://github.com/pulsardev/vue-tour) ★2100 一款基于vue的流程提示、引导提示
 - [GSAP](https://github.com/greensock/GSAP) ★15.4K 一款动画组件
+- [tdesign](https://github.com/woleicom/vue-team-template) ★2.2k - 支持vue/react/小程序等多终端解决方案的UI框架
+- [vue-infinite-scroll](https://github.com/ElemeFE/vue-infinite-scroll#readme) ★2.8K - Vue 无限滚动
+- [vanilla-tilt](https://micku7zu.github.io/vanilla-tilt.js/) ★3.4K - 3D倾斜库（玻璃卡片悬停）
+- [postcss-px-to-viewport](https://github.com/evrone/postcss-px-to-viewport/blob/HEAD/README_CN.md) ★2.6K - px自动转vw
+- [style-vw-loader](https://github.com/hyy1115/style-vw-loader) ★62 - 行内样式px自动转vw
 - [vue-codemirror](https://www.npmjs.com/package/vue-codemirror) ★2.7K 一款基于vue的代码高亮组件
 - [@wangeditor/editor](https://github.com/wangeditor-team/wangEditor) ★15.3K 富文本编辑器
 
