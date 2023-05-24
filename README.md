@@ -354,6 +354,7 @@
 - [vue-codemirror](https://www.npmjs.com/package/vue-codemirror) ★2.7K 一款基于vue的代码高亮组件
 - [@wangeditor/editor](https://github.com/wangeditor-team/wangEditor) ★15.3K 富文本编辑器
 - [v-scale-screen](https://github.com/Alfred-Skyblue/v-scale-screen/blob/HEAD/README.zh_CN.md) ★423 大屏自适应容器组件
+- [vue-drag-resize](https://github.com/kirillmurashov/vue-drag-resize#readme) ★1.9K 一个高度可定制的拖拽和调整大小的组件
 
 ## 服务端
 
