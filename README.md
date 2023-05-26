@@ -338,6 +338,7 @@
 - [toast](https://ui.toast.com/) 使用组件库，包含编辑器、日历、图像编辑等
 - [vue-image-crop-upload](https://github.com/dai-siki/vue-image-crop-upload/blob/master/README-zh.md) ★1900 vue图片剪裁上传组件
 - [vue-splitpane](https://github.com/PanJiaChen/vue-split-pane#readme) ★459 窗口拆分
+- [splitpanes](https://github.com/antoniandre/splitpanes) ★1.4K 窗口拆分
 - [vue-material-input](https://www.npmjs.com/package/vue-material-input) ★23 输入后标题上移
 - [vue-draggable-resizable](https://github.com/mauricius/vue-draggable-resizable) ★2.6K 一款基于vue2.0的H5编辑器
 - [vue3-draggable-resizable](https://github.com/a7650/vue3-draggable-resizable/blob/main/docs/document_zh.md) ★298 一款基于vue3.0的H5编辑器
