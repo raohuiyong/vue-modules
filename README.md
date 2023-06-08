@@ -357,6 +357,7 @@
 - [v-scale-screen](https://github.com/Alfred-Skyblue/v-scale-screen/blob/HEAD/README.zh_CN.md) ★423 大屏自适应容器组件
 - [vue-drag-resize](https://github.com/kirillmurashov/vue-drag-resize#readme) ★1.9K 一个高度可定制的拖拽和调整大小的组件
 - [v-viewer](https://github.com/mirari/v-viewer) ★2.2K 图像查看器组件，支持旋转，缩放，缩放等
+- [pinia](https://github.com/vuejs/pinia) ★10.3k - Vuex-状态管理
 
 ## 服务端
 
