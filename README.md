@@ -359,6 +359,7 @@
 - [v-viewer](https://github.com/mirari/v-viewer) ★2.2K 图像查看器组件，支持旋转，缩放，缩放等
 - [pinia](https://github.com/vuejs/pinia) ★10.3k - Vuex-状态管理
 - [tvision-color](https://www.npmjs.com/package/tvision-color) ★ - 一款颜色调色板，支持生成主题色以及风格配置
+- [portfinder](https://github.com/http-party/node-portfinder) ★845 - 检测端口是否占用并返回新的有效端口
 
 ## 服务端
 
