@@ -233,6 +233,7 @@
 
 ## 实用库
 
+- [webpack-api-mocker](https://github.com/jaywcjlove/mocker-api#readme) ★461 - mock模拟
 - [vuex](https://github.com/vuejs/vuex) ★8043 - 专为 Vue.js 应用程序开发的状态管理模式
 - [vue-loader](https://github.com/vuejs/vue-loader) ★1847 - Vue.js 针对 Webpack 的组件装载插件
 - [vue-validator](https://github.com/vuejs/vue-validator) ★1807 - vue 的验证器插件
