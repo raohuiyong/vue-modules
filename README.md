@@ -233,7 +233,7 @@
 
 ## 实用库
 
-- [webpack-api-mocker](https://github.com/jaywcjlove/mocker-api#readme) ★461 - mock模拟
+- [webpack-api-mocker](https://github.com/jaywcjlove/mocker-api#readme) ★461 - mock 模拟
 - [vuex](https://github.com/vuejs/vuex) ★8043 - 专为 Vue.js 应用程序开发的状态管理模式
 - [vue-loader](https://github.com/vuejs/vue-loader) ★1847 - Vue.js 针对 Webpack 的组件装载插件
 - [vue-validator](https://github.com/vuejs/vue-validator) ★1807 - vue 的验证器插件
@@ -331,29 +331,29 @@
 - [vue-count-to](https://github.com/PanJiaChen/vue-countTo) ★1100 - 数字计数动画
 - [lucky-canvas](https://github.com/LuckDraw/lucky-canvas?awesome-github-vue) ★2300 - 一个基于 JavaScript 的跨平台 ( 大转盘 / 九宫格 ) 抽奖插件
 - [element-ui-el-table-draggable](https://github.com/WakuwakuP/element-ui-el-table-draggable#readme) ★80 - 一个基于 element-ui 中 el-table 组件添加拖拽功
-能
+  能
 - [websocket-heartbeat-js](https://github.com/zimv/websocket-heartbeat-js) ★592 - 心跳检测及自动重连机制
 - [sign-canvas](https://github.com/langyuxiansheng/vue-sign-canvas) ★253 - 基于 canvas 开发的手写签名板(电子签名板)
 - [vue-awesome](https://github.com/Justineo/vue-awesome/blob/master/README.zh_CN.md) ★2300 - 基于 Vue.js 的强大 SVG 图标组件。已内置 [Font Awesome](https://fontawesome.com/) 图标。
-- [@jiaminghi/data-view](https://github.com/DataV-Team/DataV#readme) ★6000 - 基于Vue的数据可视化组件库
+- [@jiaminghi/data-view](https://github.com/DataV-Team/DataV#readme) ★6000 - 基于 Vue 的数据可视化组件库
 - [toast](https://ui.toast.com/) 使用组件库，包含编辑器、日历、图像编辑等
-- [vue-image-crop-upload](https://github.com/dai-siki/vue-image-crop-upload/blob/master/README-zh.md) ★1900 vue图片剪裁上传组件
+- [vue-image-crop-upload](https://github.com/dai-siki/vue-image-crop-upload/blob/master/README-zh.md) ★1900 vue 图片剪裁上传组件
 - [vue-splitpane](https://github.com/PanJiaChen/vue-split-pane#readme) ★459 窗口拆分
 - [splitpanes](https://github.com/antoniandre/splitpanes) ★1.4K 窗口拆分
 - [vue-material-input](https://www.npmjs.com/package/vue-material-input) ★23 输入后标题上移
-- [vue-draggable-resizable](https://github.com/mauricius/vue-draggable-resizable) ★2.6K 一款基于vue2.0的H5编辑器
-- [vue3-draggable-resizable](https://github.com/a7650/vue3-draggable-resizable/blob/main/docs/document_zh.md) ★298 一款基于vue3.0的H5编辑器
-- [AILabel](https://www.npmjs.com/package/ailabel) ★ 一款基于vue2.0的标注编辑器
-- [labelbee](https://github.com/open-mmlab/labelbee/blob/main/packages/lb-demo/README.md) ★95 一款基于React的标注编辑器
-- [vue-carousel](https://github.com/SSENSE/vue-carousel) ★1700 一款基于vue的轮播组件
-- [vue-tour](https://github.com/pulsardev/vue-tour) ★2100 一款基于vue的流程提示、引导提示
+- [vue-draggable-resizable](https://github.com/mauricius/vue-draggable-resizable) ★2.6K 一款基于 vue2.0 的 H5 编辑器
+- [vue3-draggable-resizable](https://github.com/a7650/vue3-draggable-resizable/blob/main/docs/document_zh.md) ★298 一款基于 vue3.0 的 H5 编辑器
+- [AILabel](https://www.npmjs.com/package/ailabel) ★ 一款基于 vue2.0 的标注编辑器
+- [labelbee](https://github.com/open-mmlab/labelbee/blob/main/packages/lb-demo/README.md) ★95 一款基于 React 的标注编辑器
+- [vue-carousel](https://github.com/SSENSE/vue-carousel) ★1700 一款基于 vue 的轮播组件
+- [vue-tour](https://github.com/pulsardev/vue-tour) ★2100 一款基于 vue 的流程提示、引导提示
 - [GSAP](https://github.com/greensock/GSAP) ★15.4K 一款动画组件
-- [tdesign](https://github.com/woleicom/vue-team-template) ★2.2k - 支持vue/react/小程序等多终端解决方案的UI框架
+- [tdesign](https://github.com/woleicom/vue-team-template) ★2.2k - 支持 vue/react/小程序等多终端解决方案的 UI 框架
 - [vue-infinite-scroll](https://github.com/ElemeFE/vue-infinite-scroll#readme) ★2.8K - Vue 无限滚动
-- [vanilla-tilt](https://micku7zu.github.io/vanilla-tilt.js/) ★3.4K - 3D倾斜库（玻璃卡片悬停）
-- [postcss-px-to-viewport](https://github.com/evrone/postcss-px-to-viewport/blob/HEAD/README_CN.md) ★2.6K - px自动转vw
-- [style-vw-loader](https://github.com/hyy1115/style-vw-loader) ★62 - 行内样式px自动转vw
-- [vue-codemirror](https://www.npmjs.com/package/vue-codemirror) ★2.7K 一款基于vue的代码高亮组件
+- [vanilla-tilt](https://micku7zu.github.io/vanilla-tilt.js/) ★3.4K - 3D 倾斜库（玻璃卡片悬停）
+- [postcss-px-to-viewport](https://github.com/evrone/postcss-px-to-viewport/blob/HEAD/README_CN.md) ★2.6K - px 自动转 vw
+- [style-vw-loader](https://github.com/hyy1115/style-vw-loader) ★62 - 行内样式 px 自动转 vw
+- [vue-codemirror](https://www.npmjs.com/package/vue-codemirror) ★2.7K 一款基于 vue 的代码高亮组件
 - [@wangeditor/editor](https://github.com/wangeditor-team/wangEditor) ★15.3K 富文本编辑器
 - [v-scale-screen](https://github.com/Alfred-Skyblue/v-scale-screen/blob/HEAD/README.zh_CN.md) ★423 大屏自适应容器组件
 - [vue-drag-resize](https://github.com/kirillmurashov/vue-drag-resize#readme) ★1.9K 一个高度可定制的拖拽和调整大小的组件
@@ -361,6 +361,9 @@
 - [pinia](https://github.com/vuejs/pinia) ★10.3k - Vuex-状态管理
 - [tvision-color](https://www.npmjs.com/package/tvision-color) ★ - 一款颜色调色板，支持生成主题色以及风格配置
 - [portfinder](https://github.com/http-party/node-portfinder) ★845 - 检测端口是否占用并返回新的有效端口
+- [vue-grid-layout](https://github.com/jbaysolutions/vue-grid-layout) ★6.4K - 一个类似于 Gridster 的栅格布局系统
+- [vuescroll](https://github.com/YvesCoding/vuescroll) ★1.3K - 滚动条组件
+- [vue-scrollto](https://github.com/rigor789/vue-scrollto) ★2K - 滚动到元素，支持指令和函数调用
 
 ## 服务端
 
