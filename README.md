@@ -365,6 +365,7 @@
 - [vue-grid-layout](https://github.com/jbaysolutions/vue-grid-layout) ★6.4K - 一个类似于 Gridster 的栅格布局系统
 - [vuescroll](https://github.com/YvesCoding/vuescroll) ★1.3K - 滚动条组件
 - [vue-scrollto](https://github.com/rigor789/vue-scrollto) ★2K - 滚动到元素，支持指令和函数调用
+- [web-animations-js](https://github.com/web-animations/web-animations-js) ★3.7K - js动画库
 
 ## 服务端
 
