@@ -354,7 +354,8 @@
 - [postcss-px-to-viewport](https://github.com/evrone/postcss-px-to-viewport/blob/HEAD/README_CN.md) ★2.6K - px 自动转 vw
 - [style-vw-loader](https://github.com/hyy1115/style-vw-loader) ★62 - 行内样式 px 自动转 vw
 - [vue-codemirror](https://www.npmjs.com/package/vue-codemirror) ★2.7K 一款基于 vue 的代码高亮组件
-- [@wangeditor/editor](https://github.com/wangeditor-team/wangEditor) ★15.3K 富文本编辑器
+- [tinymce](https://www.tiny.cloud/docs/tinymce/6/full-featured-premium-demo) ★15.3K 富文本编辑器
+- [@wangeditor/editor](https://github.com/wangeditor-team/wangEditor) ★13.7K 富文本编辑器
 - [v-scale-screen](https://github.com/Alfred-Skyblue/v-scale-screen/blob/HEAD/README.zh_CN.md) ★423 大屏自适应容器组件
 - [vue-drag-resize](https://github.com/kirillmurashov/vue-drag-resize#readme) ★1.9K 一个高度可定制的拖拽和调整大小的组件
 - [v-viewer](https://github.com/mirari/v-viewer) ★2.2K 图像查看器组件，支持旋转，缩放，缩放等
