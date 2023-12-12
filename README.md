@@ -237,7 +237,7 @@
 - [vuex](https://github.com/vuejs/vuex) ★8043 - 专为 Vue.js 应用程序开发的状态管理模式
 - [vue-loader](https://github.com/vuejs/vue-loader) ★1847 - Vue.js 针对 Webpack 的组件装载插件
 - [vue-validator](https://github.com/vuejs/vue-validator) ★1807 - vue 的验证器插件
-- [vue-lazyload](https://github.com/hilongjw/vue-lazyload) ★1224 - 用于懒加载的 Vue 模块
+- [vue-lazyload](https://github.com/hilongjw/vue-lazyload) ★7.9K - 用于懒加载的 Vue 模块
 - [vuelidate](https://github.com/monterail/vuelidate) ★1075 - 简单轻量级的基于模块的 Vue.js 验证
 - [vue-i18n](https://github.com/kazupon/vue-i18n) ★1053 - VueJS 的多语言切换插件
 - [qingcheng](https://github.com/zerqu/qingcheng) ★736 - qingcheng 主题
@@ -366,6 +366,7 @@
 - [vuescroll](https://github.com/YvesCoding/vuescroll) ★1.3K - 滚动条组件
 - [vue-scrollto](https://github.com/rigor789/vue-scrollto) ★2K - 滚动到元素，支持指令和函数调用
 - [web-animations-js](https://github.com/web-animations/web-animations-js) ★3.7K - js动画库
+- [event-emitter](https://github.com/medikoo/event-emitter) ★234 - js自定义事件绑定
 
 ## 服务端
 
