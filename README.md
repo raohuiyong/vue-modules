@@ -367,6 +367,7 @@
 - [vue-scrollto](https://github.com/rigor789/vue-scrollto) ★2K - 滚动到元素，支持指令和函数调用
 - [web-animations-js](https://github.com/web-animations/web-animations-js) ★3.7K - js动画库
 - [event-emitter](https://github.com/medikoo/event-emitter) ★234 - js自定义事件绑定
+- [EasyPlayer.js](https://www.npmjs.com/package/@easydarwin/easyplayer) ★ - video播放插件（v5.1.1在vue3使用有问题）
 
 ## 服务端
 
