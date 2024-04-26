@@ -61,7 +61,10 @@
 - [vue-core-image-upload](https://github.com/Vanthink-UED/vue-core-image-upload) ★393 - 轻量级的 vue 上传插件
 - [vue-progressbar](https://github.com/hilongjw/vue-progressbar) ★1.4K - vue 轻量级顶部进度条
 - [Gokotta](https://github.com/Zhangdroid/Gokotta) ★375 - 简单的音乐播放器
-- [vue-sortable](https://github.com/sagalbot/vue-sortable) ★373 - 轻松添加拖拽排序
+- [vue-sortable](https://github.com/sagalbot/vue-sortable) ★724 - 轻松添加拖拽排序
+- [vue-draggable-next](https://github.com/anish2690/vue-draggable-next) ★42 一款基于 vue3.0 的拖拽排序
+- [vue-draggable](https://github.com/Vivify-Ideas/vue-draggable) ★308 拖拽排序
+- [vue-grid-layout](https://github.com/jbaysolutions/vue-grid-layout) ★1.4K 瀑布流式的拖拽排序
 - [vue-picture-input](https://github.com/alessiomaffeis/vue-picture-input) ★352 - 移动友好的图片文件输入组件
 - [vue-echarts-v3](https://github.com/xlsdg/vue-echarts-v3) ★351 - VueJS 组件封装
 - [vue-video-player](https://github.com/surmon-china/vue-video-player) ★336 - VueJS 视频及直播播放器
@@ -98,18 +101,20 @@
 - [vue-baidu-map](https://github.com/Dafrok/vue-baidu-map) ★170 - 基于 Vue 2 的百度地图组件库
 - [sweet-modal-vue](https://github.com/adeptoas/sweet-modal-vue) ★170 - 精美的点击提示对话框
 - [vue-particles](https://github.com/creotip/vue-particles) ★168 - 粒子背景的 vue 组件
-- [vue-swiper](https://github.com/weilao/vue-swiper) ★167 - 易于使用的滑块组件vue1.0
+- [vue-swiper](https://github.com/weilao/vue-swiper) ★167 - 易于使用的滑块组件 vue1.0
 - [vue-slide](https://github.com/hilongjw/vue-slide) ★161 - vue 轻量级滑动组件
 - [vue-dragula](https://github.com/Astray-git/vue-dragula) ★157 - 使拖放变得简单
 - [vue-drag-and-drop-list](https://github.com/Alex-fun/vue-drag-and-drop-list) ★156 - 创建排序列表的 Vue 指令
 - [vue2-editor](https://github.com/davidroyer/vue2-editor) ★155 - HTML 编辑器
+- [md-editor-v3](https://imzbf.github.io/md-editor-v3/zh-CN/index) ★1.2K - Markdown 编辑器 Vue3 版本
 - [vue-charts](https://github.com/hchstera/vue-charts) ★152 - 轻松渲染一个图表
 - [vue-data-grid](https://github.com/LucienLee/vue-data-grid) ★151 - VueJS 复杂桌面交互示例
 - [vuwe](https://github.com/vuwe/vuwe) ★150 - 基于微信 WeUI 所开发的专用于 Vue2 的组件库
 - [vue-progressive-image](https://github.com/MatteoGabriele/vue-progressive-image) ★148 - Vue 的渐进图像加载插件
 - [vue-msgbox](https://github.com/ElemeFE/vue-msgbox) ★148 - vuejs 的消息框
 - [vue-lazyload-img](https://github.com/JALBAA/vue-lazyload-img) ★147 - 移动优化的 vue 图片懒加载插件
-- [vue-dragging](https://github.com/hilongjw/vue-dragging) ★146 - 使元素可以拖拽
+- [vue-dragging](https://github.com/hilongjw/vue-dragging) ★146 - 使元素可以拖拽 vue<=2
+- [vue-draggable-plus](https://github.com/Alfred-Skyblue/vue-draggable-plus) ★2.2K - 支持 Vue2 和 Vue3 的拖拽组件
 - [vue-instant](https://github.com/santiblanko/vue-instant) ★143 - 轻松创建自动提示的自定义搜索控件
 - [vue-social-sharing](https://github.com/nicolasbeauvais/vue-social-sharing) ★142 - 社交分享组件
 - [vue-images](https://github.com/littlewin-wang/vue-images) ★139 - 显示一组图片的 lightbox 组件
@@ -117,6 +122,7 @@
 - [vue-typer](https://github.com/cngu/vue-typer) ★130 - 模拟用户输入选择和删除文本的 Vue 组件
 - [vue-highcharts](https://github.com/weizhenye/vue-highcharts) ★130 - HighCharts 组件
 - [vue-tooltip](https://github.com/Akryum/vue-tooltip) ★129 - 带绑定信息提示的提示工具
+- [@vue-office](https://github.com/501351981/vue-office) ★3K - 支持 word(.docx)、excel(.xlsx,.xls)、pdf 等各类型 office 文件预览
 - [vue-svgicon](https://github.com/MMF-FE/vue-svgicon) ★127 - 创建 svg 图标组件的工具
 - [wdui](https://github.com/wdfe/wdui) ★124 - 基于 Vue2 的 UI 组件库
 - [vue2-loading-bar](https://github.com/BosNaufal/vue2-loading-bar) ★118 - 最简单的仿 Youtube 加载条视图
@@ -368,9 +374,9 @@
 - [vue-grid-layout](https://github.com/jbaysolutions/vue-grid-layout) ★6.4K - 一个类似于 Gridster 的栅格布局系统
 - [vuescroll](https://github.com/YvesCoding/vuescroll) ★1.3K - 滚动条组件
 - [vue-scrollto](https://github.com/rigor789/vue-scrollto) ★2K - 滚动到元素，支持指令和函数调用
-- [web-animations-js](https://github.com/web-animations/web-animations-js) ★3.7K - js动画库
-- [event-emitter](https://github.com/medikoo/event-emitter) ★234 - js自定义事件绑定
-- [EasyPlayer.js](https://www.npmjs.com/package/@easydarwin/easyplayer) ★ - video播放插件（v5.1.1在vue3使用有问题）
+- [web-animations-js](https://github.com/web-animations/web-animations-js) ★3.7K - js 动画库
+- [event-emitter](https://github.com/medikoo/event-emitter) ★234 - js 自定义事件绑定
+- [EasyPlayer.js](https://www.npmjs.com/package/@easydarwin/easyplayer) ★ - video 播放插件（v5.1.1 在 vue3 使用有问题）
 - [mpegts.js](https://github.com/xqq/mpegts.js/blob/master/README_zh.md) ★1.2K - 在 HTML5 上直接播放 MPEG2-TS 流的播放器
 
 ## 服务端
