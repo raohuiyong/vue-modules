@@ -378,6 +378,10 @@
 - [event-emitter](https://github.com/medikoo/event-emitter) ★234 - js 自定义事件绑定
 - [EasyPlayer.js](https://www.npmjs.com/package/@easydarwin/easyplayer) ★ - video 播放插件（v5.1.1 在 vue3 使用有问题）
 - [mpegts.js](https://github.com/xqq/mpegts.js/blob/master/README_zh.md) ★1.2K - 在 HTML5 上直接播放 MPEG2-TS 流的播放器
+- [vue-fluid-dnd](https://vue-fluid-dnd.netlify.app/introduction/introduction/) ★171 - 基于 VUE3 的列表拖拽
+- [tesseract.js](https://github.com/naptha/tesseract.js) ★34.1K - 解析图片里面的文字
+- [driver.js](https://github.com/kamranahmedse/driver.js) ★21.3K - 用户引导
+- [signature_pad](https://github.com/szimek/signature_pad) ★10.5K - 适用于所有现代桌面和移动浏览器的在线签名板
 
 ## 服务端
 
@@ -398,6 +402,8 @@
 - [vue-generate-component](https://github.com/NetanelBasal/vue-generate-component) ★56 - 轻松生成 Vue js 组件的 CLI 工具
 - [vue-multipage-cli](https://github.com/xwpongithub/vue-multipage-cli) ★40 - 简单的多页 CLI
 - [VuejsStarterKit](https://github.com/MetinSeylan/VuejsStarterKit) ★29 - vuejs starter 套件
+- [autofit.js](https://www.npmjs.com/package/autofit.js) ★1.1K - PC 项目自适应屏幕的工具
+- [web-tracing](https://github.com/M-cheng-web/web-tracing) ★2.1K - 基于 JS 跨平台插件，为前端项目提供【 埋点、行为、性能、异常、请求、资源、路由、曝光、录屏 】监控手段
 
 ## 应用实例
 
