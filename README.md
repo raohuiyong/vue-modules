@@ -59,7 +59,8 @@
 - [vue-scroller](https://github.com/wangdahoo/vue-scroller) ★444 - Vonic UI 的功能性组件
 - [vue-datepicker](https://github.com/hilongjw/vue-datepicker) ★436 - 日历和日期选择组件
 - [vue-core-image-upload](https://github.com/Vanthink-UED/vue-core-image-upload) ★393 - 轻量级的 vue 上传插件
-- [vue-progressbar](https://github.com/hilongjw/vue-progressbar) ★1.4K - vue 轻量级顶部进度条
+- [vue-progressbar](https://github.com/hilongjw/vue-progressbar) ★1.4K - vue vue2.0 轻量级顶部进度条
+- [callapp-lib](https://github.com/suanmei/callapp-lib#readme) ★2.5K - H5唤起客户端
 - [Gokotta](https://github.com/Zhangdroid/Gokotta) ★375 - 简单的音乐播放器
 - [vue-sortable](https://github.com/sagalbot/vue-sortable) ★724 - 轻松添加拖拽排序
 - [vue-draggable-next](https://github.com/anish2690/vue-draggable-next) ★42 一款基于 vue3.0 的拖拽排序
@@ -67,13 +68,13 @@
 - [vue-grid-layout](https://github.com/jbaysolutions/vue-grid-layout) ★1.4K 瀑布流式的拖拽排序
 - [vue-picture-input](https://github.com/alessiomaffeis/vue-picture-input) ★352 - 移动友好的图片文件输入组件
 - [vue-echarts-v3](https://github.com/xlsdg/vue-echarts-v3) ★351 - VueJS 组件封装
-- [vue-video-player](https://github.com/surmon-china/vue-video-player) ★336 - VueJS 视频及直播播放器
+- [vue-video-player](https://github.com/surmon-china/vue-video-player) ★5.3K - VueJS 视频及直播播放器
 - [vue-google-maps](https://github.com/GuillaumeLeclerc/vue-google-maps) ★334 - 带有双向数据绑定 Google 地图组件
 - [vue-trend](https://github.com/QingWei-Li/vue-trend) ★332 - 简单优雅的星光线条
 - [vuejs-datepicker](https://github.com/charliekassel/vuejs-datepicker) ★314 - vue 日期选择器组件
 - [vue-fullcalendar](https://github.com/Wanderxx/vue-fullcalendar) ★313 - 基于 vue.js 的全日历组件
 - [vue-html5-editor](https://github.com/PeakTai/vue-html5-editor) ★303 - html5 所见即所得编辑器
-- [vue-upload-component](https://github.com/lian-yue/vue-upload-component) ★298 - Vuejs 文件上传组件
+- [vue-upload-component](https://github.com/lian-yue/vue-upload-component) ★2.7K - Vuejs 文件上传组件
 - [DataVisualization](https://github.com/SimonZhangITer/DataVisualization) ★298 - 数据可视化
 - [vue-tables-2](https://github.com/matfish2/vue-tables-2) ★291 - 显示数据的 bootstrap 样式网格
 - [VueStar](https://github.com/OYsun/VueStar) ★270 - 带星星动画的 vue 点赞按钮
@@ -81,8 +82,8 @@
 - [vue-paginate](https://github.com/TahaSh/vue-paginate) ★261 - 分页数据的简约 VueJS 插件
 - [vue-ydui](https://github.com/ydcss/vue-ydui) ★247 - 基于 Vue2 的移动端和微信 UI
 - [vue-mugen-scroll](https://github.com/egoist/vue-mugen-scroll) ★239 - 无限滚动组件
-- [vue-virtual-scroller](https://github.com/Akryum/vue-virtual-scroller) ★7.5K - 虚拟滚动列表组件
-- [vue-virtual-scroll-list](https://github.com/tangbc/vue-virtual-scroll-list#readme) ★3100 - 虚拟滚动列表组件
+- [vue-virtual-scroller](https://github.com/Akryum/vue-virtual-scroller) ★9.7K - 虚拟滚动列表组件
+- [vue-virtual-scroll-list](https://github.com/tangbc/vue-virtual-scroll-list#readme) ★4.4K - 虚拟滚动列表组件
 - [vue-virtual-scroll-grid](https://github.com/rocwang/vue-virtual-scroll-grid) ★275 - 虚拟滚动卡片组件
 - [vue2-calendar](https://github.com/icai/vue2-calendar) ★236 - 支持 lunar 和日期事件的日期选择器
 - [vue-dropzone](https://github.com/rowanwins/vue-dropzone) ★233 - 用于文件上传的 Vue 组件
@@ -174,7 +175,7 @@
 - [vue-popup-mixin](https://github.com/myronliu347/vue-popup-mixin) ★47 - 用于管理弹出框的遮盖层
 - [vue-ripple-directive](https://github.com/PygmySlowLoris/vue-ripple-directive) ★45 - 使用 Vue 指令的 Material 波纹效果
 - [vue-cropper](https://github.com/xyxiao001/vue-cropper) ★42 - 一个简单的 vue 的图片裁剪插件
-- [cropperjs](https://github.com/xyxiao001/vue-cropper) ★11.4K - 图片裁剪插件
+- [cropperjs](https://github.com/xyxiao001/vue-cropper) ★12.8K - 图片裁剪插件
 - [vue-ztree](https://github.com/lisiyizu/vue-ztree) ★41 - 用 vue 写的树层级组件
 - [vue-touch-keyboard](https://github.com/icebob/vue-touch-keyboard) ★41 - VueJS 虚拟键盘组件
 - [cubeex](https://github.com/fangyongbao/cubeex) ★40 - 包含一套完整的移动 UI
@@ -263,7 +264,7 @@
 - [vue-timeago](https://github.com/egoist/vue-timeago) ★195 - VueJS 的时间前组件
 - [blessed-vue](https://github.com/lyonlai/blessed-vue) ★181 - 编写命令行 UI 的 VueJS 运行时
 - [vue-unit](https://github.com/wrseward/vue-unit) ★179 - 创建单元测试组件
-- [vue-authenticate](https://github.com/dgrubelic/vue-authenticate) ★177 - 简单的 VueJS 身份认证库
+- [vue-authenticate](https://github.com/dgrubelic/vue-authenticate) ★1.4K - 简单的 VueJS 身份认证库
 - [vue-scrollTo](https://github.com/rigor789/vue-scrollTo) ★174 - 滚动到元素的 VueJS 指令
 - [vue-svg-icon](https://github.com/cenkai88/vue-svg-icon) ★157 - vue2 的可变彩色 svg 图标方案
 - [vue-focus](https://github.com/simplesmiler/vue-focus) ★148 - 可重用 VueJS 组件的焦点指令
@@ -364,8 +365,9 @@
 - [postcss-pxtorem](https://github.com/cuth/postcss-pxtorem) ★2k - px 自动转 rem
 - [vue-codemirror](https://www.npmjs.com/package/vue-codemirror) ★2.7K 一款基于 vue 的代码高亮组件
 - [tinymce](https://www.tiny.cloud/docs/tinymce/6/full-featured-premium-demo) ★15.3K 富文本编辑器
+- [textbus](https://github.com/textbus/textbus) ★1.2K 富文本编辑器
 - [@wangeditor/editor](https://github.com/wangeditor-team/wangEditor) ★13.7K 富文本编辑器
-- [v-scale-screen](https://github.com/Alfred-Skyblue/v-scale-screen/blob/HEAD/README.zh_CN.md) ★423 大屏自适应容器组件
+- [v-scale-screen](https://github.com/Alfred-Skyblue/v-scale-screen/blob/HEAD/README.zh_CN.md) ★423 v2/v3大屏自适应容器组件
 - [vue-drag-resize](https://github.com/kirillmurashov/vue-drag-resize#readme) ★1.9K 一个高度可定制的拖拽和调整大小的组件
 - [v-viewer](https://github.com/mirari/v-viewer) ★2.2K 图像查看器组件，支持旋转，缩放，缩放等
 - [pinia](https://github.com/vuejs/pinia) ★10.3k - Vuex-状态管理
@@ -382,6 +384,8 @@
 - [tesseract.js](https://github.com/naptha/tesseract.js) ★34.1K - 解析图片里面的文字
 - [driver.js](https://github.com/kamranahmedse/driver.js) ★21.3K - 用户引导
 - [signature_pad](https://github.com/szimek/signature_pad) ★10.5K - 适用于所有现代桌面和移动浏览器的在线签名板
+- [vue-office](https://github.com/501351981/vue-office#readme) ★3.6K - 文档预览
+- [gridstackjs](https://github.com/gridstack/gridstack.js) ★7.1K - 自由拖拽
 
 ## 服务端
 
@@ -392,7 +396,7 @@
 - [doubanMovie-SSR](https://github.com/monkeyWangs/doubanMovie-SSR) ★85 - Vue 豆瓣电影服务端渲染
 - [vue-ssr](https://github.com/hilongjw/vue-ssr) ★80 - 结合 Express 使用 Vue2 服务端渲染
 - [vue-easy-renderer](https://github.com/leaves4j/vue-easy-renderer) ★44 - Nodejs 服务端渲染
-- [ZLMediaKit](https://github.com/ZLMediaKit/ZLMediaKit) ★11.4K -流媒体服务器
+- [ZLMediaKit](https://github.com/ZLMediaKit/ZLMediaKit) ★13.4K -流媒体服务器
 
 ## 辅助工具
 
@@ -402,7 +406,8 @@
 - [vue-generate-component](https://github.com/NetanelBasal/vue-generate-component) ★56 - 轻松生成 Vue js 组件的 CLI 工具
 - [vue-multipage-cli](https://github.com/xwpongithub/vue-multipage-cli) ★40 - 简单的多页 CLI
 - [VuejsStarterKit](https://github.com/MetinSeylan/VuejsStarterKit) ★29 - vuejs starter 套件
-- [autofit.js](https://www.npmjs.com/package/autofit.js) ★1.1K - PC 项目自适应屏幕的工具
+- [autofit.js](https://www.npmjs.com/package/autofit.js) ★1.3K - PC 项目自适应屏幕的工具
+- [sentry](https://github.com/getsentry/sentry) ★39.4K - 数据埋点、监测
 - [web-tracing](https://github.com/M-cheng-web/web-tracing) ★2.1K - 基于 JS 跨平台插件，为前端项目提供【 埋点、行为、性能、异常、请求、资源、路由、曝光、录屏 】监控手段
 
 ## 应用实例
@@ -430,6 +435,7 @@
 
 ## Demo
 
+- [vue.easydo.work](http://vue.easydo.work/) ★*** - VUE后台管理系统模板
 - [vue2-elm](https://github.com/bailicangdu/vue2-elm) ★8036 - 重写饿了么 webapp
 - [Vue-cnodejs](https://github.com/shinygang/Vue-cnodejs) ★2491 - 基于 vue 重写 Cnodejs.org 的 webapp
 - [NeteaseCloudWebApp](https://github.com/javaSwing/NeteaseCloudWebApp) ★1549 - 高仿网易云音乐的 webapp
