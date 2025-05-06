@@ -240,6 +240,9 @@
 - [vue-element-starter](https://github.com/Metnew/vue-element-starter) ★83 - vue 启动页
 - [vuemin](https://github.com/yangjiewu/vuemin) ★17 - 基于 Vue 的企业级前端开发框架
 - [vue-team-template](https://github.com/woleicom/vue-team-template) ★12 - 一种构建 vue 项目的选择方案
+- [decimal.js](https://github.com/woleicom/vue-team-template) ★6.7K - 用于JavaScript的任意精度十进制类型
+- [dinero.js](https://github.com/dinerojs/dinero.js) ★6.4K - 用于货币计算的 JavaScript 工具库,解决开发者在金融、电商、会计等场景中处理货币时的精度丢失、汇率转换、格式化输出等痛点
+- [@kjgl77/datav-vue3](https://github.com/vaemusic/datav-vue3) ★81 - 大屏数据可视化组件库
 
 ## 实用库
 
