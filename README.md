@@ -60,7 +60,7 @@
 - [vue-datepicker](https://github.com/hilongjw/vue-datepicker) ★436 - 日历和日期选择组件
 - [vue-core-image-upload](https://github.com/Vanthink-UED/vue-core-image-upload) ★393 - 轻量级的 vue 上传插件
 - [vue-progressbar](https://github.com/hilongjw/vue-progressbar) ★1.4K - vue vue2.0 轻量级顶部进度条
-- [callapp-lib](https://github.com/suanmei/callapp-lib#readme) ★2.5K - H5唤起客户端
+- [callapp-lib](https://github.com/suanmei/callapp-lib#readme) ★2.5K - H5 唤起客户端
 - [Gokotta](https://github.com/Zhangdroid/Gokotta) ★375 - 简单的音乐播放器
 - [vue-sortable](https://github.com/sagalbot/vue-sortable) ★724 - 轻松添加拖拽排序
 - [vue-draggable-next](https://github.com/anish2690/vue-draggable-next) ★42 一款基于 vue3.0 的拖拽排序
@@ -240,9 +240,11 @@
 - [vue-element-starter](https://github.com/Metnew/vue-element-starter) ★83 - vue 启动页
 - [vuemin](https://github.com/yangjiewu/vuemin) ★17 - 基于 Vue 的企业级前端开发框架
 - [vue-team-template](https://github.com/woleicom/vue-team-template) ★12 - 一种构建 vue 项目的选择方案
-- [decimal.js](https://github.com/woleicom/vue-team-template) ★6.7K - 用于JavaScript的任意精度十进制类型
+- [decimal.js](https://github.com/woleicom/vue-team-template) ★6.7K - 用于 JavaScript 的任意精度十进制类型
 - [dinero.js](https://github.com/dinerojs/dinero.js) ★6.4K - 用于货币计算的 JavaScript 工具库,解决开发者在金融、电商、会计等场景中处理货币时的精度丢失、汇率转换、格式化输出等痛点
 - [@kjgl77/datav-vue3](https://github.com/vaemusic/datav-vue3) ★81 - 大屏数据可视化组件库
+- [particles.js](https://github.com/VincentGarreau/particles.js) ★29.6K - 一个用于创建粒子的轻量级 JavaScript 库
+- [GSAP](https://github.com/greensock/GSAP) ★21.6K - 滚动驱动动画
 
 ## 实用库
 
@@ -370,7 +372,7 @@
 - [tinymce](https://www.tiny.cloud/docs/tinymce/6/full-featured-premium-demo) ★15.3K 富文本编辑器
 - [textbus](https://github.com/textbus/textbus) ★1.2K 富文本编辑器
 - [@wangeditor/editor](https://github.com/wangeditor-team/wangEditor) ★13.7K 富文本编辑器
-- [v-scale-screen](https://github.com/Alfred-Skyblue/v-scale-screen/blob/HEAD/README.zh_CN.md) ★423 v2/v3大屏自适应容器组件
+- [v-scale-screen](https://github.com/Alfred-Skyblue/v-scale-screen/blob/HEAD/README.zh_CN.md) ★423 v2/v3 大屏自适应容器组件
 - [vue-drag-resize](https://github.com/kirillmurashov/vue-drag-resize#readme) ★1.9K 一个高度可定制的拖拽和调整大小的组件
 - [v-viewer](https://github.com/mirari/v-viewer) ★2.2K 图像查看器组件，支持旋转，缩放，缩放等
 - [pinia](https://github.com/vuejs/pinia) ★10.3k - Vuex-状态管理
@@ -412,6 +414,7 @@
 - [autofit.js](https://www.npmjs.com/package/autofit.js) ★1.3K - PC 项目自适应屏幕的工具
 - [sentry](https://github.com/getsentry/sentry) ★39.4K - 数据埋点、监测
 - [web-tracing](https://github.com/M-cheng-web/web-tracing) ★2.1K - 基于 JS 跨平台插件，为前端项目提供【 埋点、行为、性能、异常、请求、资源、路由、曝光、录屏 】监控手段
+- [picsum](https://picsum.photos/) 随机生成指定尺寸的占位图
 
 ## 应用实例
 
@@ -438,7 +441,7 @@
 
 ## Demo
 
-- [vue.easydo.work](http://vue.easydo.work/) ★*** - VUE后台管理系统模板
+- [vue.easydo.work](http://vue.easydo.work/) ★\*\*\* - VUE 后台管理系统模板
 - [vue2-elm](https://github.com/bailicangdu/vue2-elm) ★8036 - 重写饿了么 webapp
 - [Vue-cnodejs](https://github.com/shinygang/Vue-cnodejs) ★2491 - 基于 vue 重写 Cnodejs.org 的 webapp
 - [NeteaseCloudWebApp](https://github.com/javaSwing/NeteaseCloudWebApp) ★1549 - 高仿网易云音乐的 webapp
