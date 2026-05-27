@@ -1,0 +1,17 @@
+{
+	"name": "vue-modules",
+	"version": "0.1.3-beta.1",
+	"description": "由于[awesome-github-vue](https://github.com/opendigg/awesome-github-vue)似乎已经不维护了，暂时又没有找到其它替代地址，所以基于[awesome-github-vue](https://github.com/opendigg/awesome-github-vue)进行更新迭代新的项目，如果有更好用的 vue 插件，欢迎大家给我留言",
+	"main": "index.js",
+	"scripts": {
+		"pub:el-beta": "npm version prerelease --preid=beta --no-git-tag-version --force",
+		"pub:pa-beta": "npm version prepatch --preid=beta --no-git-tag-version --force",
+		"pub:mi-beta": "npm version preminor --preid=beta --no-git-tag-version --force",
+		"pub:ma-beta": "npm version premajor --preid=beta --no-git-tag-version --force",
+		"pub:pa": "npm version patch --no-git-tag-version --force",
+		"pub:mi": "npm version minor --no-git-tag-version --force",
+		"pub:ma": "npm version major --no-git-tag-version --force"
+	},
+	"author": "",
+	"license": "ISC"
+}
